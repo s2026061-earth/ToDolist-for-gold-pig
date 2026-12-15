@@ -1,35 +1,81 @@
+
 <!doctype html>
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ToDo</title>
+  <meta name="theme-color" content="#873b59">
+  <title>My Sweet ToDo ♡</title>
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
 <body>
   <main class="app">
+
     <header class="app-header">
-      <img class="app-icon" src="image/notebook.svg" alt="メモ帳">
-      <h1>ToDo</h1>
+      <div class="header-decoration">✧･ﾟ: *✧･ﾟ:* ♡</div>
+      <h1>My Sweet ToDo</h1>
+      <p class="subtitle">毎日をかわいく、計画的に ♡</p>
+      <div class="header-decoration">୨୧ ───── ♡ ───── ୨୧</div>
     </header>
 
-    <form id="todo-form" class="todo-form">
-      <label for="todo-input">やること</label>
-      <div class="form-row">
-        <input id="todo-input" type="text" maxlength="100" required>
-        <button type="submit">追加</button>
-      </div>
-    </form>
+    <section class="main-card">
 
-    <section class="todo-section" aria-labelledby="todo-heading">
-      <div class="section-heading">
-        <h2 id="todo-heading">一覧</h2>
-      </div>
-      <ul id="todo-list" class="todo-list"></ul>
-      <p id="empty-message" class="empty-message">ToDoはありません。</p>
+      <form id="todo-form" class="todo-form">
+        <h2>♡ 今日のやること ♡</h2>
+
+        <label for="todo-input">やることを入力してね</label>
+        <input
+          id="todo-input"
+          type="text"
+          maxlength="100"
+          placeholder="例：数学の宿題をする"
+          required
+        >
+
+        <label for="todo-date">期限</label>
+        <input id="todo-date" type="date">
+
+        <button type="submit" class="add-button">
+          ♡ ToDoを追加 ♡
+        </button>
+      </form>
+
+      <section id="cheer-section" class="cheer-section" hidden>
+        <div class="cheer-character">
+          <img
+            src="image/todo.webp"
+            alt="応援してくれるアイドルの女の子"
+          >
+        </div>
+
+        <div class="cheer-message">
+          <span class="cheer-title">♡ 応援メッセージ ♡</span>
+          <p id="cheer-text"></p>
+        </div>
+      </section>
+
+      <section class="todo-section" aria-labelledby="todo-heading">
+        <div class="section-heading">
+          <h2 id="todo-heading">♡ ToDo一覧 ♡</h2>
+          <span class="list-decoration">✧</span>
+        </div>
+
+        <ul id="todo-list" class="todo-list"></ul>
+
+        <p id="empty-message" class="empty-message">
+          まだToDoはありません。<br>
+          最初の予定を登録してみよう ♡
+        </p>
+      </section>
+
     </section>
-    <footer>データはこのブラウザに保存されます。</footer>
+
+    <footer>
+      <p>♡ Your dreams start with one small step ♡</p>
+      <p>データはこのブラウザに保存されます。</p>
+    </footer>
+
   </main>
 </body>
 </html>
